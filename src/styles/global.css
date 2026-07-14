@@ -1,0 +1,139 @@
+:root {
+  /* Colors */
+  --color-bg: #ffffff;
+  --color-ink: #17181a;
+  --color-ink-soft: #4a4c50;
+  --color-mint: #cdead9;
+  --color-mint-soft: #dff1e6;
+  --color-pink: #f6c7de;
+  --color-green-highlight: #c7e9bd;
+  --color-orange: #f2a34c;
+  --color-coral: #ee6a53;
+  --color-purple: #7c5cff;
+  --color-line: #e7e5e0;
+
+  /* Type */
+  --font-display: "Kalam", "Comic Sans MS", cursive;
+  --font-body: "Poppins", system-ui, sans-serif;
+
+  /* Layout */
+  --container: 1200px;
+  --gutter: clamp(20px, 5vw, 80px);
+  --radius-lg: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.highlight {
+  padding: 0 0.2em;
+  border-radius: 0.3em;
+  white-space: nowrap;
+}
+
+.highlight--pink {
+  background: var(--color-pink);
+}
+
+.highlight--green {
+  background: var(--color-green-highlight);
+}
+
+.underline {
+  position: relative;
+  white-space: nowrap;
+}
+
+.underline::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  bottom: -0.08em;
+  height: 0.09em;
+  background: var(--color-orange);
+  border-radius: 2px;
+}
+
+.eyebrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-ink);
+  border-bottom: 2px solid var(--color-ink);
+  padding-bottom: 2px;
+  transition: gap 0.25s ease, opacity 0.25s ease;
+}
+
+.eyebrow-link:hover {
+  gap: 16px;
+  opacity: 0.75;
+}
+
+.eyebrow-link svg {
+  transition: transform 0.25s ease;
+}
+
+.eyebrow-link:hover svg {
+  transform: translateX(4px);
+}
+
+.section {
+  position: relative;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-coral);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

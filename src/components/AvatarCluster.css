@@ -1,0 +1,63 @@
+.avatar-cluster {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.avatar-cluster__item {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  box-shadow: 0 10px 24px -10px rgba(23, 24, 26, 0.25);
+  transition: transform 0.35s ease;
+}
+
+.avatar-cluster__item:hover {
+  transform: translateY(-6px) scale(1.03);
+}
+
+.avatar-cluster--hero .avatar-cluster__item--sm {
+  width: 88px;
+  height: 88px;
+}
+
+.avatar-cluster--hero .avatar-cluster__item--md {
+  width: 110px;
+  height: 110px;
+}
+
+.avatar-cluster--hero .avatar-cluster__item--lg {
+  width: 140px;
+  height: 140px;
+}
+
+.avatar-cluster--testimonial .avatar-cluster__item--sm {
+  width: 64px;
+  height: 64px;
+}
+
+.avatar-cluster--testimonial .avatar-cluster__item--md {
+  width: 84px;
+  height: 84px;
+}
+
+.avatar-cluster--testimonial .avatar-cluster__item--lg {
+  width: 110px;
+  height: 110px;
+}
+
+@media (max-width: 720px) {
+  .avatar-cluster--hero .avatar-cluster__item--sm {
+    width: 56px;
+    height: 56px;
+  }
+  .avatar-cluster--hero .avatar-cluster__item--md {
+    width: 70px;
+    height: 70px;
+  }
+  .avatar-cluster--hero .avatar-cluster__item--lg {
+    width: 88px;
+    height: 88px;
+  }
+}
